@@ -1,0 +1,88 @@
+2025-09-03T08:17:11.776-06:00  INFO 10618 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : Starting SpringBootMysqlApplication using Java 21.0.8 with PID 10618 (/mnt/Compartidos/TRAINIBIT/spring-boot-mysql/target/classes started by harold in /mnt/Compartidos/TRAINIBIT/spring-boot-mysql)
+2025-09-03T08:17:11.778-06:00  INFO 10618 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : No active profile set, falling back to 1 default profile: "default"
+2025-09-03T08:17:12.239-06:00  INFO 10618 --- [spring-boot-mysql] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2025-09-03T08:17:12.258-06:00  INFO 10618 --- [spring-boot-mysql] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 JDBC repository interfaces.
+2025-09-03T08:17:12.626-06:00  INFO 10618 --- [spring-boot-mysql] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-03T08:17:12.642-06:00  INFO 10618 --- [spring-boot-mysql] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-03T08:17:12.642-06:00  INFO 10618 --- [spring-boot-mysql] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03T08:17:12.678-06:00  INFO 10618 --- [spring-boot-mysql] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-03T08:17:12.679-06:00  INFO 10618 --- [spring-boot-mysql] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 857 ms
+2025-09-03T08:17:13.039-06:00  INFO 10618 --- [spring-boot-mysql] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-03T08:17:13.355-06:00  INFO 10618 --- [spring-boot-mysql] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@44aa2e13
+2025-09-03T08:17:13.357-06:00  INFO 10618 --- [spring-boot-mysql] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-03T08:17:13.664-06:00  INFO 10618 --- [spring-boot-mysql] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-03T08:17:13.673-06:00  INFO 10618 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : Started SpringBootMysqlApplication in 2.291 seconds (process running for 2.519)
+2025-09-03T08:23:29.917-06:00  INFO 10618 --- [spring-boot-mysql] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03T08:23:29.922-06:00  INFO 10618 --- [spring-boot-mysql] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-03T08:23:29.929-06:00  INFO 10618 --- [spring-boot-mysql] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-03T08:23:29.943-06:00  INFO 10618 --- [spring-boot-mysql] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-03T08:41:14.158-06:00  INFO 18958 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : Starting SpringBootMysqlApplication using Java 17.0.16 with PID 18958 (/mnt/Compartidos/TRAINIBIT/spring-boot-mysql/target/classes started by harold in /mnt/Compartidos/TRAINIBIT/spring-boot-mysql)
+2025-09-03T08:41:14.161-06:00  INFO 18958 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : No active profile set, falling back to 1 default profile: "default"
+2025-09-03T08:41:14.655-06:00  INFO 18958 --- [spring-boot-mysql] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2025-09-03T08:41:14.672-06:00  INFO 18958 --- [spring-boot-mysql] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 JDBC repository interfaces.
+2025-09-03T08:41:15.055-06:00  INFO 18958 --- [spring-boot-mysql] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-03T08:41:15.067-06:00  INFO 18958 --- [spring-boot-mysql] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-03T08:41:15.068-06:00  INFO 18958 --- [spring-boot-mysql] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03T08:41:15.100-06:00  INFO 18958 --- [spring-boot-mysql] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-03T08:41:15.101-06:00  INFO 18958 --- [spring-boot-mysql] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 895 ms
+2025-09-03T08:41:15.436-06:00  INFO 18958 --- [spring-boot-mysql] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-03T08:41:15.740-06:00  INFO 18958 --- [spring-boot-mysql] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4b9dbf07
+2025-09-03T08:41:15.742-06:00  INFO 18958 --- [spring-boot-mysql] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-03T08:41:15.904-06:00  INFO 18958 --- [spring-boot-mysql] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-03T08:41:15.918-06:00  INFO 18958 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : Started SpringBootMysqlApplication in 2.241 seconds (process running for 2.708)
+2025-09-03T08:45:05.200-06:00  INFO 18958 --- [spring-boot-mysql] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03T08:45:05.201-06:00  INFO 18958 --- [spring-boot-mysql] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-03T08:45:05.203-06:00  INFO 18958 --- [spring-boot-mysql] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-03T08:47:20.866-06:00  INFO 18958 --- [spring-boot-mysql] [http-nio-8080-exec-8] c.t.l.s.controller.DataBaseController    : listDatabases()
+2025-09-03T08:47:29.272-06:00  INFO 18958 --- [spring-boot-mysql] [http-nio-8080-exec-9] c.t.l.s.controller.DataBaseController    : listDatabases()
+2025-09-03T08:47:30.548-06:00  INFO 18958 --- [spring-boot-mysql] [http-nio-8080-exec-10] c.t.l.s.controller.DataBaseController    : listDatabases()
+2025-09-03T08:50:35.701-06:00  INFO 18958 --- [spring-boot-mysql] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03T08:50:35.706-06:00  INFO 18958 --- [spring-boot-mysql] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-03T08:50:35.718-06:00  INFO 18958 --- [spring-boot-mysql] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-03T08:50:35.735-06:00  INFO 18958 --- [spring-boot-mysql] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-03T08:50:38.452-06:00  INFO 21952 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : Starting SpringBootMysqlApplication using Java 17.0.16 with PID 21952 (/mnt/Compartidos/TRAINIBIT/spring-boot-mysql/target/classes started by harold in /mnt/Compartidos/TRAINIBIT/spring-boot-mysql)
+2025-09-03T08:50:38.454-06:00  INFO 21952 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : No active profile set, falling back to 1 default profile: "default"
+2025-09-03T08:50:39.066-06:00  INFO 21952 --- [spring-boot-mysql] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2025-09-03T08:50:39.091-06:00  INFO 21952 --- [spring-boot-mysql] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 0 JDBC repository interfaces.
+2025-09-03T08:50:39.449-06:00  INFO 21952 --- [spring-boot-mysql] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-03T08:50:39.461-06:00  INFO 21952 --- [spring-boot-mysql] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-03T08:50:39.461-06:00  INFO 21952 --- [spring-boot-mysql] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03T08:50:39.492-06:00  INFO 21952 --- [spring-boot-mysql] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-03T08:50:39.492-06:00  INFO 21952 --- [spring-boot-mysql] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1007 ms
+2025-09-03T08:50:39.869-06:00  INFO 21952 --- [spring-boot-mysql] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-03T08:50:40.122-06:00  INFO 21952 --- [spring-boot-mysql] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7a04f730
+2025-09-03T08:50:40.124-06:00  INFO 21952 --- [spring-boot-mysql] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-03T08:50:40.367-06:00  INFO 21952 --- [spring-boot-mysql] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-03T08:50:40.380-06:00  INFO 21952 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : Started SpringBootMysqlApplication in 2.401 seconds (process running for 2.916)
+2025-09-03T08:51:18.505-06:00  INFO 21952 --- [spring-boot-mysql] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03T08:51:18.506-06:00  INFO 21952 --- [spring-boot-mysql] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-03T08:51:18.507-06:00  INFO 21952 --- [spring-boot-mysql] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-03T08:51:18.558-06:00  INFO 21952 --- [spring-boot-mysql] [http-nio-8080-exec-1] c.t.l.s.controller.DataBaseController    : listTables(bookstore)
+2025-09-03T08:51:40.191-06:00  INFO 21952 --- [spring-boot-mysql] [http-nio-8080-exec-4] c.t.l.s.controller.DataBaseController    : listTables(bookstore)
+2025-09-03T08:56:30.020-06:00  INFO 21952 --- [spring-boot-mysql] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03T08:56:30.025-06:00  INFO 21952 --- [spring-boot-mysql] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-03T08:56:30.035-06:00  INFO 21952 --- [spring-boot-mysql] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-03T08:56:30.051-06:00  INFO 21952 --- [spring-boot-mysql] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-03T08:56:31.983-06:00  INFO 23654 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : Starting SpringBootMysqlApplication using Java 17.0.16 with PID 23654 (/mnt/Compartidos/TRAINIBIT/spring-boot-mysql/target/classes started by harold in /mnt/Compartidos/TRAINIBIT/spring-boot-mysql)
+2025-09-03T08:56:31.986-06:00  INFO 23654 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : No active profile set, falling back to 1 default profile: "default"
+2025-09-03T08:56:32.576-06:00  INFO 23654 --- [spring-boot-mysql] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2025-09-03T08:56:32.596-06:00  INFO 23654 --- [spring-boot-mysql] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 0 JDBC repository interfaces.
+2025-09-03T08:56:32.946-06:00  INFO 23654 --- [spring-boot-mysql] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-03T08:56:32.958-06:00  INFO 23654 --- [spring-boot-mysql] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-03T08:56:32.958-06:00  INFO 23654 --- [spring-boot-mysql] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03T08:56:32.989-06:00  INFO 23654 --- [spring-boot-mysql] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-03T08:56:32.989-06:00  INFO 23654 --- [spring-boot-mysql] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 969 ms
+2025-09-03T08:56:33.308-06:00  INFO 23654 --- [spring-boot-mysql] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-03T08:56:33.551-06:00  INFO 23654 --- [spring-boot-mysql] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4b9dbf07
+2025-09-03T08:56:33.552-06:00  INFO 23654 --- [spring-boot-mysql] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-03T08:56:33.704-06:00  INFO 23654 --- [spring-boot-mysql] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-03T08:56:33.713-06:00  INFO 23654 --- [spring-boot-mysql] [main] c.t.l.s.SpringBootMysqlApplication       : Started SpringBootMysqlApplication in 2.252 seconds (process running for 2.686)
+2025-09-03T08:56:40.490-06:00  INFO 23654 --- [spring-boot-mysql] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03T08:56:40.490-06:00  INFO 23654 --- [spring-boot-mysql] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-03T08:56:40.492-06:00  INFO 23654 --- [spring-boot-mysql] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-03T08:56:40.527-06:00  INFO 23654 --- [spring-boot-mysql] [http-nio-8080-exec-2] c.t.l.s.controller.DataBaseController    : listTables(bookstore)
+2025-09-03T08:56:47.929-06:00  INFO 23654 --- [spring-boot-mysql] [http-nio-8080-exec-3] c.t.l.s.controller.DataBaseController    : listDatabases()
+2025-09-03T08:58:28.857-06:00  INFO 23654 --- [spring-boot-mysql] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03T08:58:28.861-06:00  INFO 23654 --- [spring-boot-mysql] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-03T08:58:28.869-06:00  INFO 23654 --- [spring-boot-mysql] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-03T08:58:28.888-06:00  INFO 23654 --- [spring-boot-mysql] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
